@@ -13,7 +13,7 @@ Acting as an **IT Business Analyst**, I conducted end-to-end requirements elicit
 * **Technology Assessment & Change Management Plan:** Outlined EMR/portal architecture recommendations, role-based staff training, hypercare support, and post-implementation KPI evaluation metrics.
 
 ## Business Process Flows (As-Is vs. To-Be)
-![Hospital Process Flow]()
+![Hospital Process Flow](diagrams/Hospital_Process_Flow_AsIs_ToBe.png)
 
 ## Tools & Methodologies
 * **Documentation & Analysis:** Business Requirements Document (BRD), Gap Analysis, Stakeholder Mapping, MoSCoW / Impact-Feasibility Prioritization
